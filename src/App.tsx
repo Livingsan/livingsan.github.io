@@ -2224,8 +2224,8 @@ export default function App() {
               
               {/* Primary Download Resume Button */}
               <a 
-                href="/RAJENDRAN LIVINGSAN.pdf"
-                download="RAJENDRAN-LIVINGSAN-CV.pdf"
+                href="/RAJENDRAN LIVINGSAN-CV.pdf"
+                download="RAJENDRAN LIVINGSAN-CV.pdf"
                 className="inline-flex items-center gap-2 px-5 py-3.5 bg-[var(--accent-primary)] hover:bg-[var(--accent-hover)] text-white font-semibold text-xs sm:text-sm tracking-wide rounded-xl shadow-md shadow-[var(--accent-primary)]/20 hover:shadow-lg hover:shadow-[var(--accent-primary)]/30 transition-all duration-200 active:scale-[0.98] border border-[var(--accent-primary)] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
                 <FileText className="w-4 h-4" />
@@ -3021,8 +3021,9 @@ export default function App() {
                 </div>
 
                 <p className="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed pt-1">
-                  Final-year undergraduate specializing in Software Engineering, with a focus on full-stack development, artificial intelligence, databases, cloud computing, and software engineering practices.
-                </p>
+Software Engineering graduate with a focus on full-stack development, artificial intelligence, databases, cloud computing, and software engineering practices.
+
+ </p>
 
                 <div className="pt-3 border-t border-[var(--border-color)]">
                   <div className="text-[11px] font-mono text-[var(--text-muted)] mb-2.5 uppercase tracking-wider font-semibold">Academic Focus Areas</div>
